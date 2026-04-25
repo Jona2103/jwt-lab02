@@ -2,7 +2,6 @@ import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import Login from './Login';
 import Dashboard from './Dashboard';
 import PrivateRoute from './PrivateRoute';
-import AttackerView from './AttackerView';
 
 function App() {
   return (
@@ -17,7 +16,6 @@ function App() {
             </PrivateRoute>
           }
         />
-        <Route path="/attacker" element={<AttackerView />} />
         <Route path="*" element={<Navigate to="/" />} />
       </Routes>
     </BrowserRouter>
@@ -25,5 +23,3 @@ function App() {
 }
 
 export default App;
-
-
